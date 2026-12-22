@@ -31,110 +31,6 @@
     <display-name>MTV 97</display-name>
     <display-name>MTV97</display-name>
   </channel>
-  <programme start="20261222131713 +0000" stop="20261222132822 +0000" channel="toonami-east">
-    <title lang="en">Ed Edd Eddy Fa-la-la la-la Ed</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222132822 +0000" stop="20261222133641 +0000" channel="toonami-east">
-    <title lang="en">George and Juniors Christmas Spectacular</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222133641 +0000" stop="20261222134438 +0000" channel="toonami-east">
-    <title lang="en">Johnny Bravo Twas the Night</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222134438 +0000" stop="20261222135326 +0000" channel="toonami-east">
-    <title lang="en">I Am Weasel Happy Baboon Holidays</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222135326 +0000" stop="20261222140130 +0000" channel="toonami-east">
-    <title lang="en">I Am Weasel I Rs first Bike</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222140130 +0000" stop="20261222142553 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball</title>
-    <sub-title lang="en">Tien's Atonement</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">107</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
-  </programme>
-  <programme start="20261222142553 +0000" stop="20261222144942 +0000" channel="toonami-east">
-    <title lang="en">Sailor Moon</title>
-    <sub-title lang="en">Little Miss Manners</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">33</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
-  </programme>
-  <programme start="20261222144942 +0000" stop="20261222151300 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Old Buu Emerges</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">268</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261222151300 +0000" stop="20261222153623 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Earth Reborn</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">269</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261222153623 +0000" stop="20261222174719 +0000" channel="toonami-east">
-    <title lang="en">Gundam Wing</title>
-    <sub-title lang="en">And Its Name is Epyon</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">34</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
-  </programme>
-  <programme start="20261222174719 +0000" stop="20261222180916 +0000" channel="toonami-east">
-    <title lang="en">Men in Black: The Series</title>
-    <sub-title lang="en">The Opening Gambit Syndrome</sub-title>
-    <category lang="en">Marvel vs Capcom</category>
-    <episode-num system="onscreen">42</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/M2q5NRC.gif"/>
-  </programme>
-  <programme start="20261222180916 +0000" stop="20261222183339 +0000" channel="toonami-east">
-    <title lang="en">Street Fighter II: V</title>
-    <sub-title lang="en">Fight to the Finish (Round Two)</sub-title>
-    <category lang="en">Marvel vs Capcom</category>
-    <episode-num system="onscreen">26</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/mQiuwRJ.gif"/>
-  </programme>
-  <programme start="20261222183339 +0000" stop="20261222185530 +0000" channel="toonami-east">
-    <title lang="en">Spider-Man</title>
-    <sub-title lang="en">The Awakening</sub-title>
-    <category lang="en">Marvel vs Capcom</category>
-    <episode-num system="onscreen">47</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
-  </programme>
-  <programme start="20261222185530 +0000" stop="20261222191916 +0000" channel="toonami-east">
-    <title lang="en">Silverhawks</title>
-    <sub-title lang="en">The Hardware Trap, Part 1</sub-title>
-    <category lang="en">Toonami O.G.</category>
-    <episode-num system="onscreen">14</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/dpR9jOG.gif"/>
-  </programme>
-  <programme start="20261222191916 +0000" stop="20261222194351 +0000" channel="toonami-east">
-    <title lang="en">Ronin Warriors</title>
-    <sub-title lang="en">Saber Stryke's Deadly Challenge</sub-title>
-    <category lang="en">Toonami O.G.</category>
-    <episode-num system="onscreen">22</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/NYqBWaN.gif"/>
-  </programme>
-  <programme start="20261222194351 +0000" stop="20261222200910 +0000" channel="toonami-east">
-    <title lang="en">Mobile Suit Zeta Gundam</title>
-    <sub-title lang="en">The Mirror of Rosamia</sub-title>
-    <category lang="en">Toonami O.G.</category>
-    <episode-num system="onscreen">48</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/Tqe7v2I.gif"/>
-  </programme>
-  <programme start="20261222200910 +0000" stop="20261222203357 +0000" channel="toonami-east">
-    <title lang="en">Voltron: Defender of the Universe</title>
-    <sub-title lang="en">Raid of the Alien Mice</sub-title>
-    <category lang="en">Toonami O.G.</category>
-    <episode-num system="onscreen">24</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/VUAvKNX.gif"/>
-  </programme>
   <programme start="20261222203357 +0000" stop="20261222210000 +0000" channel="toonami-east">
     <title lang="en">Beast Wars</title>
     <sub-title lang="en">Optimal Situation</sub-title>
@@ -207,9 +103,16 @@
     <title lang="en">Johnny Bravo Christmas</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261223013325 +0000" stop="20261223022554 +0000" channel="toonami-east">
+  <programme start="20261223013325 +0000" stop="20261223020130 +0000" channel="toonami-east">
     <title lang="en">Ed Edd Eddy Jingle Jingle Jangle</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261223020130 +0000" stop="20261223022554 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball</title>
+    <sub-title lang="en">Goku vs. King Piccolo</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">109</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
   </programme>
   <programme start="20261223022554 +0000" stop="20261223024942 +0000" channel="toonami-east">
     <title lang="en">Sailor Moon</title>
@@ -245,26 +148,12 @@
     <episode-num system="onscreen">56</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
   </programme>
-  <programme start="20261223041243 +0000" stop="20261223043736 +0000" channel="toonami-east">
+  <programme start="20261223041243 +0000" stop="20261223052618 +0000" channel="toonami-east">
     <title lang="en">Home Movies</title>
     <sub-title lang="en">Law and Boarder</sub-title>
     <category lang="en">Ghost Planet</category>
     <episode-num system="onscreen">12</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
-  </programme>
-  <programme start="20261223043736 +0000" stop="20261223050130 +0000" channel="toonami-east">
-    <title lang="en">Cartoon Planet</title>
-    <sub-title lang="en">Those Miserables</sub-title>
-    <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">21</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/I5Lgh6a.gif"/>
-  </programme>
-  <programme start="20261223050130 +0000" stop="20261223052618 +0000" channel="toonami-east">
-    <title lang="en">Trigun</title>
-    <sub-title lang="en">Quick Draw</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">10</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/5Gde0JD.gif"/>
   </programme>
   <programme start="20261223052618 +0000" stop="20261223055100 +0000" channel="toonami-east">
     <title lang="en">Yu Yu Hakusho: Ghost Files</title>
@@ -273,12 +162,26 @@
     <episode-num system="onscreen">18</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/zLgdAie.gif"/>
   </programme>
-  <programme start="20261223055100 +0000" stop="20261223070000 +0000" channel="toonami-east">
+  <programme start="20261223055100 +0000" stop="20261223061246 +0000" channel="toonami-east">
     <title lang="en">Rurouni Kenshin</title>
     <sub-title lang="en">To Save a Small Life! Lady Doctor Megumi to the Rescue</sub-title>
     <category lang="en">Midnight Run</category>
     <episode-num system="onscreen">14</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/litCtMD.gif"/>
+  </programme>
+  <programme start="20261223061246 +0000" stop="20261223063643 +0000" channel="toonami-east">
+    <title lang="en">Lupin the 3rd</title>
+    <sub-title lang="en">Christmas at Tiffany's</sub-title>
+    <category lang="en">Midnight Run</category>
+    <episode-num system="onscreen">64</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ttnXgu9.gif"/>
+  </programme>
+  <programme start="20261223063643 +0000" stop="20261223070000 +0000" channel="toonami-east">
+    <title lang="en">Ranma 1/2</title>
+    <sub-title lang="en">The Return of the Hawaiian Headmaster from Hell</sub-title>
+    <category lang="en">Midnight Run</category>
+    <episode-num system="onscreen">65</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/GZNzBTy.gif"/>
   </programme>
   <programme start="20261223070000 +0000" stop="20261223072710 +0000" channel="toonami-east">
     <title lang="en">Escaflowne</title>
@@ -315,26 +218,12 @@
     <episode-num system="onscreen">18</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/izHAHny.gif"/>
   </programme>
-  <programme start="20261223090000 +0000" stop="20261223092933 +0000" channel="toonami-east">
+  <programme start="20261223090000 +0000" stop="20261223102546 +0000" channel="toonami-east">
     <title lang="en">Pokemon</title>
     <sub-title lang="en">Fire and Ice</sub-title>
     <category lang="en">Classic Toon</category>
     <episode-num system="onscreen">76</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/VfdN6pP.gif"/>
-  </programme>
-  <programme start="20261223092933 +0000" stop="20261223100130 +0000" channel="toonami-east">
-    <title lang="en">Batman: The Animated Series</title>
-    <sub-title lang="en">Shadow of the Bat Part 1</sub-title>
-    <category lang="en">Classic Toon</category>
-    <episode-num system="onscreen">61</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/nygJi6C.gif"/>
-  </programme>
-  <programme start="20261223100130 +0000" stop="20261223102546 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball</title>
-    <sub-title lang="en">Goku's Revenge</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">108</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
   </programme>
   <programme start="20261223102546 +0000" stop="20261223104926 +0000" channel="toonami-east">
     <title lang="en">Sailor Moon</title>
@@ -343,12 +232,30 @@
     <episode-num system="onscreen">34</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
-  <programme start="20261223104926 +0000" stop="20261223122355 +0000" channel="toonami-east">
+  <programme start="20261223104926 +0000" stop="20261223111231 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball Z</title>
     <sub-title lang="en">Call to Action</sub-title>
     <category lang="en">Toonami</category>
     <episode-num system="onscreen">270</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261223111231 +0000" stop="20261223113559 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball Z</title>
+    <sub-title lang="en">People of Earth Unite</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">271</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261223113559 +0000" stop="20261223120100 +0000" channel="toonami-east">
+    <title lang="en">Mobile Fighter G Gundam</title>
+    <sub-title lang="en">Battle Royal Begins! Dark Gundam Revived</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">41</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261223120100 +0000" stop="20261223122355 +0000" channel="toonami-east">
+    <title lang="en">Tis The Season To Be Smurfy</title>
+    <category lang="en">Christmas Special Feature</category>
   </programme>
   <programme start="20261223122355 +0000" stop="20261223124722 +0000" channel="toonami-east">
     <title lang="en">Yogi Bears All-Star Comedy Christmas Caper</title>
@@ -366,33 +273,12 @@
     <title lang="en">Ed Edd Eddy Jingle Jingle Jangle</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261223140130 +0000" stop="20261223142554 +0000" channel="toonami-east">
+  <programme start="20261223140130 +0000" stop="20261223153622 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball</title>
     <sub-title lang="en">Goku vs. King Piccolo</sub-title>
     <category lang="en">Toonami</category>
     <episode-num system="onscreen">109</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
-  </programme>
-  <programme start="20261223142554 +0000" stop="20261223144942 +0000" channel="toonami-east">
-    <title lang="en">Sailor Moon</title>
-    <sub-title lang="en">Ice Princess</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">35</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
-  </programme>
-  <programme start="20261223144942 +0000" stop="20261223151300 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Spirit Bomb Triumphant</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">272</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261223151300 +0000" stop="20261223153622 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Celebrations with Majin Buu</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">273</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
   <programme start="20261223153622 +0000" stop="20261223160154 +0000" channel="toonami-east">
     <title lang="en">Gundam Wing</title>
@@ -401,11 +287,39 @@
     <episode-num system="onscreen">35</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
   </programme>
-  <programme start="20261223160154 +0000" stop="20261223174618 +0000" channel="toonami-east">
+  <programme start="20261223160154 +0000" stop="20261223161243 +0000" channel="toonami-east">
     <title lang="en">Space Ghost Coast to Coast</title>
     <category lang="en">Ghost Planet</category>
     <episode-num system="onscreen">56</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
+  </programme>
+  <programme start="20261223161243 +0000" stop="20261223163736 +0000" channel="toonami-east">
+    <title lang="en">Home Movies</title>
+    <sub-title lang="en">Law and Boarder</sub-title>
+    <category lang="en">Ghost Planet</category>
+    <episode-num system="onscreen">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
+  </programme>
+  <programme start="20261223163736 +0000" stop="20261223170030 +0000" channel="toonami-east">
+    <title lang="en">Cartoon Planet</title>
+    <sub-title lang="en">Those Miserables</sub-title>
+    <category lang="en">Ghost Planet</category>
+    <episode-num system="onscreen">21</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/I5Lgh6a.gif"/>
+  </programme>
+  <programme start="20261223170030 +0000" stop="20261223172107 +0000" channel="toonami-east">
+    <title lang="en">X-Men</title>
+    <sub-title lang="en">Out of the Past (Part 2)</sub-title>
+    <category lang="en">Marvel vs Capcom</category>
+    <episode-num system="onscreen">28</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ZSZ0x1m.gif"/>
+  </programme>
+  <programme start="20261223172107 +0000" stop="20261223174618 +0000" channel="toonami-east">
+    <title lang="en">Mega Man</title>
+    <sub-title lang="en">Bad Day at Peril Park</sub-title>
+    <category lang="en">Marvel vs Capcom</category>
+    <episode-num system="onscreen">25</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/vhvmTlP.gif"/>
   </programme>
   <programme start="20261223174618 +0000" stop="20261223180840 +0000" channel="toonami-east">
     <title lang="en">Men in Black: The Series</title>
@@ -428,26 +342,12 @@
     <episode-num system="onscreen">48</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
   </programme>
-  <programme start="20261223185600 +0000" stop="20261223191951 +0000" channel="toonami-east">
+  <programme start="20261223185600 +0000" stop="20261223200936 +0000" channel="toonami-east">
     <title lang="en">Thundercats</title>
     <sub-title lang="en">Monkian's Bargain</sub-title>
     <category lang="en">Toonami O.G.</category>
     <episode-num system="onscreen">39</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/7TOnnN5.gif"/>
-  </programme>
-  <programme start="20261223191951 +0000" stop="20261223194423 +0000" channel="toonami-east">
-    <title lang="en">Ronin Warriors</title>
-    <sub-title lang="en">White Blaze's Sacrifice</sub-title>
-    <category lang="en">Toonami O.G.</category>
-    <episode-num system="onscreen">23</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/NYqBWaN.gif"/>
-  </programme>
-  <programme start="20261223194423 +0000" stop="20261223200936 +0000" channel="toonami-east">
-    <title lang="en">Mobile Suit Zeta Gundam</title>
-    <sub-title lang="en">Casualties of War</sub-title>
-    <category lang="en">Toonami O.G.</category>
-    <episode-num system="onscreen">49</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/Tqe7v2I.gif"/>
   </programme>
   <programme start="20261223200936 +0000" stop="20261223203422 +0000" channel="toonami-east">
     <title lang="en">Voltron: Defender of the Universe</title>
@@ -470,12 +370,19 @@
     <episode-num system="onscreen">77</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/VfdN6pP.gif"/>
   </programme>
-  <programme start="20261223212909 +0000" stop="20261223222539 +0000" channel="toonami-east">
+  <programme start="20261223212909 +0000" stop="20261223220130 +0000" channel="toonami-east">
     <title lang="en">Teen Titans</title>
     <sub-title lang="en">Episode 257-494</sub-title>
     <category lang="en">Classic Toon</category>
     <episode-num system="onscreen">40</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/Csz1Dr1.gif"/>
+  </programme>
+  <programme start="20261223220130 +0000" stop="20261223222539 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball</title>
+    <sub-title lang="en">Piccolo Closes In</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">110</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
   </programme>
   <programme start="20261223222539 +0000" stop="20261223224921 +0000" channel="toonami-east">
     <title lang="en">Sailor Moon</title>
@@ -505,44 +412,46 @@
     <episode-num system="onscreen">42</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
   </programme>
-  <programme start="20261224000029 +0000" stop="20261224001031 +0000" channel="toonami-east">
+  <programme start="20261224000029 +0000" stop="20261224005330 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball Z: Abridged</title>
     <sub-title lang="en">The Saiyan Formerly Known As Prince</sub-title>
     <category lang="en">Special: DBZ Abridged</category>
     <episode-num system="onscreen">26</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261224001031 +0000" stop="20261224002304 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z: Abridged</title>
-    <sub-title lang="en">Leave It To Freezer</sub-title>
-    <category lang="en">Special: DBZ Abridged</category>
-    <episode-num system="onscreen">27</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
-  </programme>
-  <programme start="20261224002304 +0000" stop="20261224003321 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z: Abridged</title>
-    <sub-title lang="en">Freeza Burn</sub-title>
-    <category lang="en">Special: DBZ Abridged</category>
-    <episode-num system="onscreen">28</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
-  </programme>
-  <programme start="20261224003321 +0000" stop="20261224004321 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z: Abridged</title>
-    <sub-title lang="en">Freeza: The Final Cut Part 1</sub-title>
-    <category lang="en">Special: DBZ Abridged</category>
-    <episode-num system="onscreen">29</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
-  </programme>
-  <programme start="20261224004321 +0000" stop="20261224005330 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z: Abridged</title>
-    <sub-title lang="en">Freeza: The Final Cut Part 2</sub-title>
-    <category lang="en">Special: DBZ Abridged</category>
-    <episode-num system="onscreen">30</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
-  </programme>
-  <programme start="20261224005330 +0000" stop="20261224024942 +0000" channel="toonami-east">
+  <programme start="20261224005330 +0000" stop="20261224011116 +0000" channel="toonami-east">
     <title lang="en">Ed Edd Eddy Fa-la-la la-la Ed</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261224011116 +0000" stop="20261224012532 +0000" channel="toonami-east">
+    <title lang="en">George and Juniors Christmas Spectacular</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261224012532 +0000" stop="20261224013916 +0000" channel="toonami-east">
+    <title lang="en">Johnny Bravo Twas the Night</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261224013916 +0000" stop="20261224015327 +0000" channel="toonami-east">
+    <title lang="en">I Am Weasel Happy Baboon Holidays</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261224015327 +0000" stop="20261224020130 +0000" channel="toonami-east">
+    <title lang="en">I Am Weasel I Rs first Bike</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261224020130 +0000" stop="20261224022553 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball</title>
+    <sub-title lang="en">Roshi's Gambit</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">111</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261224022553 +0000" stop="20261224024942 +0000" channel="toonami-east">
+    <title lang="en">Sailor Moon</title>
+    <sub-title lang="en">Tuxedo Unmasked</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">37</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
   <programme start="20261224024942 +0000" stop="20261224031300 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball Z</title>
@@ -558,46 +467,12 @@
     <episode-num system="onscreen">277</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261224033623 +0000" stop="20261224040032 +0000" channel="toonami-east">
+  <programme start="20261224033623 +0000" stop="20261224052611 +0000" channel="toonami-east">
     <title lang="en">Gundam Wing</title>
     <sub-title lang="en">Sanc Kingdom's Collapse</sub-title>
     <category lang="en">Toonami</category>
     <episode-num system="onscreen">36</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
-  </programme>
-  <programme start="20261224040032 +0000" stop="20261224041301 +0000" channel="toonami-east">
-    <title lang="en">Space Ghost Coast to Coast</title>
-    <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">57</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
-  </programme>
-  <programme start="20261224041301 +0000" stop="20261224043540 +0000" channel="toonami-east">
-    <title lang="en">Home Movies</title>
-    <sub-title lang="en">Brendon's Choice</sub-title>
-    <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">13</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
-  </programme>
-  <programme start="20261224043540 +0000" stop="20261224044823 +0000" channel="toonami-east">
-    <title lang="en">Brak Show</title>
-    <sub-title lang="en">Expiration Day</sub-title>
-    <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">7</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/uGF2Olk.gif"/>
-  </programme>
-  <programme start="20261224044823 +0000" stop="20261224050130 +0000" channel="toonami-east">
-    <title lang="en">Harvey Birdman, Attorney at Law</title>
-    <sub-title lang="en">The Devlin Made Me Do It</sub-title>
-    <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">11</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/Ong5s2M.gif"/>
-  </programme>
-  <programme start="20261224050130 +0000" stop="20261224052611 +0000" channel="toonami-east">
-    <title lang="en">Trigun</title>
-    <sub-title lang="en">Escape from Pain</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">11</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/5Gde0JD.gif"/>
   </programme>
   <programme start="20261224052611 +0000" stop="20261224055107 +0000" channel="toonami-east">
     <title lang="en">Yu Yu Hakusho: Ghost Files</title>
@@ -606,12 +481,33 @@
     <episode-num system="onscreen">19</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/zLgdAie.gif"/>
   </programme>
-  <programme start="20261224055107 +0000" stop="20261224072642 +0000" channel="toonami-east">
+  <programme start="20261224055107 +0000" stop="20261224061253 +0000" channel="toonami-east">
     <title lang="en">Rurouni Kenshin</title>
     <sub-title lang="en">Two Legendary Manslayers, Two Legendary Slashers</sub-title>
     <category lang="en">Midnight Run</category>
     <episode-num system="onscreen">15</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/litCtMD.gif"/>
+  </programme>
+  <programme start="20261224061253 +0000" stop="20261224063643 +0000" channel="toonami-east">
+    <title lang="en">Lupin the 3rd</title>
+    <sub-title lang="en">Return of the X Factor</sub-title>
+    <category lang="en">Midnight Run</category>
+    <episode-num system="onscreen">65</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ttnXgu9.gif"/>
+  </programme>
+  <programme start="20261224063643 +0000" stop="20261224070000 +0000" channel="toonami-east">
+    <title lang="en">Ranma 1/2</title>
+    <sub-title lang="en">Enter Kuno, the Night-Prowling Knight</sub-title>
+    <category lang="en">Midnight Run</category>
+    <episode-num system="onscreen">66</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/GZNzBTy.gif"/>
+  </programme>
+  <programme start="20261224070000 +0000" stop="20261224072642 +0000" channel="toonami-east">
+    <title lang="en">Escaflowne</title>
+    <sub-title lang="en">Seal of the Brothers</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WlxuoW6.gif"/>
   </programme>
   <programme start="20261224072642 +0000" stop="20261224074211 +0000" channel="toonami-east">
     <title lang="en">12 oz Mouse</title>
@@ -711,139 +607,127 @@
     <episode-num system="onscreen">28</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261224123321 +0000" stop="20261224124321 +0000" channel="toonami-east">
+  <programme start="20261224123321 +0000" stop="20261224144942 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball Z: Abridged</title>
     <sub-title lang="en">Freeza: The Final Cut Part 1</sub-title>
     <category lang="en">Special: DBZ Abridged</category>
     <episode-num system="onscreen">29</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261224124321 +0000" stop="20261224125330 +0000" channel="toonami-east">
-    <title lang="en">Dragon Ball Z: Abridged</title>
-    <sub-title lang="en">Freeza: The Final Cut Part 2</sub-title>
-    <category lang="en">Special: DBZ Abridged</category>
-    <episode-num system="onscreen">30</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
-  </programme>
-  <programme start="20261224125330 +0000" stop="20261224131116 +0000" channel="toonami-east">
-    <title lang="en">Ed Edd Eddy Fa-la-la la-la Ed</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261224131116 +0000" stop="20261224132532 +0000" channel="toonami-east">
-    <title lang="en">George and Juniors Christmas Spectacular</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261224132532 +0000" stop="20261224133916 +0000" channel="toonami-east">
-    <title lang="en">Johnny Bravo Twas the Night</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261224133916 +0000" stop="20261224140916 +0000" channel="toonami-east">
-    <title lang="en">I Am Weasel Happy Baboon Holidays</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222130130 +0000" stop="20261222132539 +0000" channel="toonami-west">
-    <title lang="en">Dragon Ball</title>
-    <sub-title lang="en">Terrible Tambourine</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">106</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
-  </programme>
-  <programme start="20261222132539 +0000" stop="20261222134922 +0000" channel="toonami-west">
-    <title lang="en">Sailor Moon</title>
-    <sub-title lang="en">Bad Hair Day</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">32</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
-  </programme>
-  <programme start="20261222134922 +0000" stop="20261222141228 +0000" channel="toonami-west">
+  <programme start="20261224144942 +0000" stop="20261224151300 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Vegeta's Respect</sub-title>
+    <sub-title lang="en">Buu's Reincarnation</sub-title>
     <category lang="en">Toonami</category>
-    <episode-num system="onscreen">266</episode-num>
+    <episode-num system="onscreen">276</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261222141228 +0000" stop="20261222143559 +0000" channel="toonami-west">
+  <programme start="20261224151300 +0000" stop="20261224153623 +0000" channel="toonami-east">
     <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Minute of Desperation</sub-title>
+    <sub-title lang="en">Goku's Next Journey</sub-title>
     <category lang="en">Toonami</category>
-    <episode-num system="onscreen">267</episode-num>
+    <episode-num system="onscreen">277</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261222143559 +0000" stop="20261222150020 +0000" channel="toonami-west">
-    <title lang="en">Mobile Fighter G Gundam</title>
-    <sub-title lang="en">The Ruthless Fight! Schwarz's Last Match</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">40</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
-  </programme>
-  <programme start="20261222150020 +0000" stop="20261222161713 +0000" channel="toonami-west">
-    <title lang="en">Batman Mask of The Phantasm</title>
-    <category lang="en">Special: Cartoon Theater</category>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/3vXdhFa.gif"/>
-  </programme>
-  <programme start="20261222161713 +0000" stop="20261222162822 +0000" channel="toonami-west">
-    <title lang="en">Ed Edd Eddy Fa-la-la la-la Ed</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222162822 +0000" stop="20261222163641 +0000" channel="toonami-west">
-    <title lang="en">George and Juniors Christmas Spectacular</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222163641 +0000" stop="20261222164438 +0000" channel="toonami-west">
-    <title lang="en">Johnny Bravo Twas the Night</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222164438 +0000" stop="20261222174942 +0000" channel="toonami-west">
-    <title lang="en">I Am Weasel Happy Baboon Holidays</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261222174942 +0000" stop="20261222181300 +0000" channel="toonami-west">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Old Buu Emerges</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">268</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261222181300 +0000" stop="20261222183623 +0000" channel="toonami-west">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Earth Reborn</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">269</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261222183623 +0000" stop="20261222190100 +0000" channel="toonami-west">
+  <programme start="20261224153623 +0000" stop="20261224160032 +0000" channel="toonami-east">
     <title lang="en">Gundam Wing</title>
-    <sub-title lang="en">And Its Name is Epyon</sub-title>
+    <sub-title lang="en">Sanc Kingdom's Collapse</sub-title>
     <category lang="en">Toonami</category>
-    <episode-num system="onscreen">34</episode-num>
+    <episode-num system="onscreen">36</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
   </programme>
-  <programme start="20261222190100 +0000" stop="20261222191440 +0000" channel="toonami-west">
+  <programme start="20261224160032 +0000" stop="20261224161301 +0000" channel="toonami-east">
     <title lang="en">Space Ghost Coast to Coast</title>
     <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">55</episode-num>
+    <episode-num system="onscreen">57</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
   </programme>
-  <programme start="20261222191440 +0000" stop="20261222193804 +0000" channel="toonami-west">
+  <programme start="20261224161301 +0000" stop="20261224163540 +0000" channel="toonami-east">
     <title lang="en">Home Movies</title>
-    <sub-title lang="en">Mortgages and Marbles</sub-title>
+    <sub-title lang="en">Brendon's Choice</sub-title>
     <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">11</episode-num>
+    <episode-num system="onscreen">13</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
   </programme>
-  <programme start="20261222193804 +0000" stop="20261222200030 +0000" channel="toonami-west">
-    <title lang="en">Dr. Katz</title>
-    <sub-title lang="en">Reunion</sub-title>
+  <programme start="20261224163540 +0000" stop="20261224164823 +0000" channel="toonami-east">
+    <title lang="en">Brak Show</title>
+    <sub-title lang="en">Expiration Day</sub-title>
     <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">32</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/ILKvVhz.gif"/>
+    <episode-num system="onscreen">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/uGF2Olk.gif"/>
   </programme>
-  <programme start="20261222200030 +0000" stop="20261222202228 +0000" channel="toonami-west">
-    <title lang="en">X-Men</title>
-    <sub-title lang="en">Out of the Past (Part 1)</sub-title>
-    <category lang="en">Marvel vs Capcom</category>
-    <episode-num system="onscreen">27</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/ZSZ0x1m.gif"/>
+  <programme start="20261224164823 +0000" stop="20261224170100 +0000" channel="toonami-east">
+    <title lang="en">Harvey Birdman, Attorney at Law</title>
+    <sub-title lang="en">The Devlin Made Me Do It</sub-title>
+    <category lang="en">Ghost Planet</category>
+    <episode-num system="onscreen">11</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Ong5s2M.gif"/>
+  </programme>
+  <programme start="20261224170100 +0000" stop="20261224184126 +0000" channel="toonami-east">
+    <title lang="en">Polar Express</title>
+    <category lang="en">Christmas Eve Block 1</category>
+  </programme>
+  <programme start="20261224184126 +0000" stop="20261224190349 +0000" channel="toonami-east">
+    <title lang="en">Batman Christmas with the Joker</title>
+    <category lang="en">Christmas Eve Block 1</category>
+  </programme>
+  <programme start="20261224190349 +0000" stop="20261224194650 +0000" channel="toonami-east">
+    <title lang="en">Pokemon Holiday Hi-Jinx</title>
+    <category lang="en">Christmas Block 2</category>
+  </programme>
+  <programme start="20261224194650 +0000" stop="20261224201533 +0000" channel="toonami-east">
+    <title lang="en">Batman Invasion Of The Secret Santas</title>
+    <category lang="en">Christmas Eve Block 3</category>
+  </programme>
+  <programme start="20261224201533 +0000" stop="20261224204628 +0000" channel="toonami-east">
+    <title lang="en">Justice League Comfort and Joy</title>
+    <category lang="en">Christmas Eve Block 3</category>
+  </programme>
+  <programme start="20261224204628 +0000" stop="20261224214750 +0000" channel="toonami-east">
+    <title lang="en">Sailor Moon S Movie</title>
+    <category lang="en">Christmas Eve Block 3</category>
+  </programme>
+  <programme start="20261224214750 +0000" stop="20261224221144 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball</title>
+    <sub-title lang="en">King Piccolo's Wish</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">112</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261224221144 +0000" stop="20261224223500 +0000" channel="toonami-east">
+    <title lang="en">Sailor Moon</title>
+    <sub-title lang="en">Fractious Friends</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">38</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261224223500 +0000" stop="20261224225841 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball Z</title>
+    <sub-title lang="en">The Arrival of Radditz</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">1</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261224225841 +0000" stop="20261224232219 +0000" channel="toonami-east">
+    <title lang="en">Dragon Ball Z</title>
+    <sub-title lang="en">The Worlds Strongest Team</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">2</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261224232219 +0000" stop="20261224234620 +0000" channel="toonami-east">
+    <title lang="en">Mobile Fighter G Gundam</title>
+    <sub-title lang="en">Royal Counterattack! Ambush of the Grand Gundam</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">43</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261224234620 +0000" stop="20261225001511 +0000" channel="toonami-east">
+    <title lang="en">A Very Digi Christmas</title>
+    <category lang="en">Christmas Eve Block 5</category>
+  </programme>
+  <programme start="20261225001511 +0000" stop="20261225004511 +0000" channel="toonami-east">
+    <title lang="en">Cavemen's Christmas</title>
+    <category lang="en">Christmas Eve Block 5</category>
   </programme>
   <programme start="20261222202228 +0000" stop="20261222204719 +0000" channel="toonami-west">
     <title lang="en">Mega Man</title>
@@ -859,12 +743,19 @@
     <episode-num system="onscreen">42</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/M2q5NRC.gif"/>
   </programme>
-  <programme start="20261222210916 +0000" stop="20261222215530 +0000" channel="toonami-west">
+  <programme start="20261222210916 +0000" stop="20261222213339 +0000" channel="toonami-west">
     <title lang="en">Street Fighter II: V</title>
     <sub-title lang="en">Fight to the Finish (Round Two)</sub-title>
     <category lang="en">Marvel vs Capcom</category>
     <episode-num system="onscreen">26</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/mQiuwRJ.gif"/>
+  </programme>
+  <programme start="20261222213339 +0000" stop="20261222215530 +0000" channel="toonami-west">
+    <title lang="en">Spider-Man</title>
+    <sub-title lang="en">The Awakening</sub-title>
+    <category lang="en">Marvel vs Capcom</category>
+    <episode-num system="onscreen">47</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
   </programme>
   <programme start="20261222215530 +0000" stop="20261222221916 +0000" channel="toonami-west">
     <title lang="en">Silverhawks</title>
@@ -962,20 +853,9 @@
     <title lang="en">Dexter vs Santa Claus</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261223040243 +0000" stop="20261223043325 +0000" channel="toonami-west">
+  <programme start="20261223040243 +0000" stop="20261223052554 +0000" channel="toonami-west">
     <title lang="en">Johnny Bravo Christmas</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261223043325 +0000" stop="20261223050130 +0000" channel="toonami-west">
-    <title lang="en">Ed Edd Eddy Jingle Jingle Jangle</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
-  </programme>
-  <programme start="20261223050130 +0000" stop="20261223052554 +0000" channel="toonami-west">
-    <title lang="en">Dragon Ball</title>
-    <sub-title lang="en">Goku vs. King Piccolo</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">109</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
   </programme>
   <programme start="20261223052554 +0000" stop="20261223054942 +0000" channel="toonami-west">
     <title lang="en">Sailor Moon</title>
@@ -984,11 +864,18 @@
     <episode-num system="onscreen">35</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
-  <programme start="20261223054942 +0000" stop="20261223063622 +0000" channel="toonami-west">
+  <programme start="20261223054942 +0000" stop="20261223061300 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z</title>
     <sub-title lang="en">Spirit Bomb Triumphant</sub-title>
     <category lang="en">Toonami</category>
     <episode-num system="onscreen">272</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261223061300 +0000" stop="20261223063622 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball Z</title>
+    <sub-title lang="en">Celebrations with Majin Buu</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">273</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
   <programme start="20261223063622 +0000" stop="20261223070154 +0000" channel="toonami-west">
@@ -1032,33 +919,47 @@
     <episode-num system="onscreen">18</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/zLgdAie.gif"/>
   </programme>
-  <programme start="20261223085100 +0000" stop="20261223091246 +0000" channel="toonami-west">
+  <programme start="20261223085100 +0000" stop="20261223102710 +0000" channel="toonami-west">
     <title lang="en">Rurouni Kenshin</title>
     <sub-title lang="en">To Save a Small Life! Lady Doctor Megumi to the Rescue</sub-title>
     <category lang="en">Midnight Run</category>
     <episode-num system="onscreen">14</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/litCtMD.gif"/>
   </programme>
-  <programme start="20261223091246 +0000" stop="20261223093643 +0000" channel="toonami-west">
-    <title lang="en">Lupin the 3rd</title>
-    <sub-title lang="en">Christmas at Tiffany's</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">64</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/ttnXgu9.gif"/>
-  </programme>
-  <programme start="20261223093643 +0000" stop="20261223100000 +0000" channel="toonami-west">
-    <title lang="en">Ranma 1/2</title>
-    <sub-title lang="en">The Return of the Hawaiian Headmaster from Hell</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">65</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/GZNzBTy.gif"/>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223122933 +0000" channel="toonami-west">
-    <title lang="en">Escaflowne</title>
-    <sub-title lang="en">The Diabolical Adonis</sub-title>
+  <programme start="20261223102710 +0000" stop="20261223104207 +0000" channel="toonami-west">
+    <title lang="en">Aqua Teen Hunger Force</title>
+    <sub-title lang="en">MC Pee Pants</sub-title>
     <category lang="en">All Kids Outta The Pool</category>
-    <episode-num system="onscreen">4</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/WlxuoW6.gif"/>
+    <episode-num system="onscreen">9</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hYYjVXJ.gif"/>
+  </programme>
+  <programme start="20261223104207 +0000" stop="20261223110950 +0000" channel="toonami-west">
+    <title lang="en">Paranoia Agent</title>
+    <sub-title lang="en">Double Lips</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/j0QCkzc.gif"/>
+  </programme>
+  <programme start="20261223110950 +0000" stop="20261223113732 +0000" channel="toonami-west">
+    <title lang="en">Shin Chan</title>
+    <sub-title lang="en">Double Fried Flavor</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">29</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWL4wlj.gif"/>
+  </programme>
+  <programme start="20261223113732 +0000" stop="20261223120000 +0000" channel="toonami-west">
+    <title lang="en">The Slayers</title>
+    <sub-title lang="en">RETURN! The Red Priest Is Back!</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/izHAHny.gif"/>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223122933 +0000" channel="toonami-west">
+    <title lang="en">Pokemon</title>
+    <sub-title lang="en">Fire and Ice</sub-title>
+    <category lang="en">Classic Toon</category>
+    <episode-num system="onscreen">76</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VfdN6pP.gif"/>
   </programme>
   <programme start="20261223122933 +0000" stop="20261223130130 +0000" channel="toonami-west">
     <title lang="en">Batman: The Animated Series</title>
@@ -1088,35 +989,38 @@
     <episode-num system="onscreen">270</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261223141231 +0000" stop="20261223143559 +0000" channel="toonami-west">
+  <programme start="20261223141231 +0000" stop="20261223154722 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z</title>
     <sub-title lang="en">People of Earth Unite</sub-title>
     <category lang="en">Toonami</category>
     <episode-num system="onscreen">271</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261223143559 +0000" stop="20261223150100 +0000" channel="toonami-west">
-    <title lang="en">Mobile Fighter G Gundam</title>
-    <sub-title lang="en">Battle Royal Begins! Dark Gundam Revived</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">41</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
-  </programme>
-  <programme start="20261223150100 +0000" stop="20261223152355 +0000" channel="toonami-west">
-    <title lang="en">Tis The Season To Be Smurfy</title>
-    <category lang="en">Christmas Special Feature</category>
-  </programme>
-  <programme start="20261223152355 +0000" stop="20261223154722 +0000" channel="toonami-west">
-    <title lang="en">Yogi Bears All-Star Comedy Christmas Caper</title>
-    <category lang="en">Christmas Special Feature</category>
-  </programme>
   <programme start="20261223154722 +0000" stop="20261223160243 +0000" channel="toonami-west">
     <title lang="en">Dexter vs Santa Claus</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261223160243 +0000" stop="20261223174942 +0000" channel="toonami-west">
+  <programme start="20261223160243 +0000" stop="20261223163325 +0000" channel="toonami-west">
     <title lang="en">Johnny Bravo Christmas</title>
     <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261223163325 +0000" stop="20261223170130 +0000" channel="toonami-west">
+    <title lang="en">Ed Edd Eddy Jingle Jingle Jangle</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
+  </programme>
+  <programme start="20261223170130 +0000" stop="20261223172554 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball</title>
+    <sub-title lang="en">Goku vs. King Piccolo</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">109</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261223172554 +0000" stop="20261223174942 +0000" channel="toonami-west">
+    <title lang="en">Sailor Moon</title>
+    <sub-title lang="en">Ice Princess</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
   <programme start="20261223174942 +0000" stop="20261223181300 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z</title>
@@ -1145,26 +1049,12 @@
     <episode-num system="onscreen">56</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
   </programme>
-  <programme start="20261223191243 +0000" stop="20261223193736 +0000" channel="toonami-west">
+  <programme start="20261223191243 +0000" stop="20261223202107 +0000" channel="toonami-west">
     <title lang="en">Home Movies</title>
     <sub-title lang="en">Law and Boarder</sub-title>
     <category lang="en">Ghost Planet</category>
     <episode-num system="onscreen">12</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
-  </programme>
-  <programme start="20261223193736 +0000" stop="20261223200030 +0000" channel="toonami-west">
-    <title lang="en">Cartoon Planet</title>
-    <sub-title lang="en">Those Miserables</sub-title>
-    <category lang="en">Ghost Planet</category>
-    <episode-num system="onscreen">21</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/I5Lgh6a.gif"/>
-  </programme>
-  <programme start="20261223200030 +0000" stop="20261223202107 +0000" channel="toonami-west">
-    <title lang="en">X-Men</title>
-    <sub-title lang="en">Out of the Past (Part 2)</sub-title>
-    <category lang="en">Marvel vs Capcom</category>
-    <episode-num system="onscreen">28</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/ZSZ0x1m.gif"/>
   </programme>
   <programme start="20261223202107 +0000" stop="20261223204618 +0000" channel="toonami-west">
     <title lang="en">Mega Man</title>
@@ -1180,12 +1070,26 @@
     <episode-num system="onscreen">43</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/M2q5NRC.gif"/>
   </programme>
-  <programme start="20261223210840 +0000" stop="20261223221951 +0000" channel="toonami-west">
+  <programme start="20261223210840 +0000" stop="20261223213339 +0000" channel="toonami-west">
     <title lang="en">Street Fighter II: V</title>
     <sub-title lang="en">Fight to the Finish (Round Three)</sub-title>
     <category lang="en">Marvel vs Capcom</category>
     <episode-num system="onscreen">27</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/mQiuwRJ.gif"/>
+  </programme>
+  <programme start="20261223213339 +0000" stop="20261223215600 +0000" channel="toonami-west">
+    <title lang="en">Spider-Man</title>
+    <sub-title lang="en">The Vampire Queen</sub-title>
+    <category lang="en">Marvel vs Capcom</category>
+    <episode-num system="onscreen">48</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
+  </programme>
+  <programme start="20261223215600 +0000" stop="20261223221951 +0000" channel="toonami-west">
+    <title lang="en">Thundercats</title>
+    <sub-title lang="en">Monkian's Bargain</sub-title>
+    <category lang="en">Toonami O.G.</category>
+    <episode-num system="onscreen">39</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7TOnnN5.gif"/>
   </programme>
   <programme start="20261223221951 +0000" stop="20261223224423 +0000" channel="toonami-west">
     <title lang="en">Ronin Warriors</title>
@@ -1285,35 +1189,46 @@
     <episode-num system="onscreen">28</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261224033321 +0000" stop="20261224034321 +0000" channel="toonami-west">
+  <programme start="20261224033321 +0000" stop="20261224052553 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z: Abridged</title>
     <sub-title lang="en">Freeza: The Final Cut Part 1</sub-title>
     <category lang="en">Special: DBZ Abridged</category>
     <episode-num system="onscreen">29</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261224034321 +0000" stop="20261224035330 +0000" channel="toonami-west">
-    <title lang="en">Dragon Ball Z: Abridged</title>
-    <sub-title lang="en">Freeza: The Final Cut Part 2</sub-title>
-    <category lang="en">Special: DBZ Abridged</category>
-    <episode-num system="onscreen">30</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
+  <programme start="20261224052553 +0000" stop="20261224054942 +0000" channel="toonami-west">
+    <title lang="en">Sailor Moon</title>
+    <sub-title lang="en">Tuxedo Unmasked</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">37</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
-  <programme start="20261224035330 +0000" stop="20261224041116 +0000" channel="toonami-west">
-    <title lang="en">Ed Edd Eddy Fa-la-la la-la Ed</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
+  <programme start="20261224054942 +0000" stop="20261224061300 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball Z</title>
+    <sub-title lang="en">Buu's Reincarnation</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">276</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261224041116 +0000" stop="20261224042532 +0000" channel="toonami-west">
-    <title lang="en">George and Juniors Christmas Spectacular</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
+  <programme start="20261224061300 +0000" stop="20261224063623 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball Z</title>
+    <sub-title lang="en">Goku's Next Journey</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">277</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
   </programme>
-  <programme start="20261224042532 +0000" stop="20261224043916 +0000" channel="toonami-west">
-    <title lang="en">Johnny Bravo Twas the Night</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
+  <programme start="20261224063623 +0000" stop="20261224070032 +0000" channel="toonami-west">
+    <title lang="en">Gundam Wing</title>
+    <sub-title lang="en">Sanc Kingdom's Collapse</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">36</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
   </programme>
-  <programme start="20261224043916 +0000" stop="20261224071301 +0000" channel="toonami-west">
-    <title lang="en">I Am Weasel Happy Baboon Holidays</title>
-    <category lang="en">Cartoon Cartoon Christmas</category>
+  <programme start="20261224070032 +0000" stop="20261224071301 +0000" channel="toonami-west">
+    <title lang="en">Space Ghost Coast to Coast</title>
+    <category lang="en">Ghost Planet</category>
+    <episode-num system="onscreen">57</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
   </programme>
   <programme start="20261224071301 +0000" stop="20261224073540 +0000" channel="toonami-west">
     <title lang="en">Home Movies</title>
@@ -1343,33 +1258,12 @@
     <episode-num system="onscreen">11</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/5Gde0JD.gif"/>
   </programme>
-  <programme start="20261224082611 +0000" stop="20261224085107 +0000" channel="toonami-west">
+  <programme start="20261224082611 +0000" stop="20261224100000 +0000" channel="toonami-west">
     <title lang="en">Yu Yu Hakusho: Ghost Files</title>
     <sub-title lang="en">Suzaku, Leader of the Beasts</sub-title>
     <category lang="en">Midnight Run</category>
     <episode-num system="onscreen">19</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/zLgdAie.gif"/>
-  </programme>
-  <programme start="20261224085107 +0000" stop="20261224091253 +0000" channel="toonami-west">
-    <title lang="en">Rurouni Kenshin</title>
-    <sub-title lang="en">Two Legendary Manslayers, Two Legendary Slashers</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">15</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/litCtMD.gif"/>
-  </programme>
-  <programme start="20261224091253 +0000" stop="20261224093643 +0000" channel="toonami-west">
-    <title lang="en">Lupin the 3rd</title>
-    <sub-title lang="en">Return of the X Factor</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">65</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/ttnXgu9.gif"/>
-  </programme>
-  <programme start="20261224093643 +0000" stop="20261224100000 +0000" channel="toonami-west">
-    <title lang="en">Ranma 1/2</title>
-    <sub-title lang="en">Enter Kuno, the Night-Prowling Knight</sub-title>
-    <category lang="en">Midnight Run</category>
-    <episode-num system="onscreen">66</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/GZNzBTy.gif"/>
   </programme>
   <programme start="20261224100000 +0000" stop="20261224102642 +0000" channel="toonami-west">
     <title lang="en">Escaflowne</title>
@@ -1378,12 +1272,33 @@
     <episode-num system="onscreen">5</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/WlxuoW6.gif"/>
   </programme>
-  <programme start="20261224102642 +0000" stop="20261224120000 +0000" channel="toonami-west">
+  <programme start="20261224102642 +0000" stop="20261224104211 +0000" channel="toonami-west">
     <title lang="en">12 oz Mouse</title>
     <sub-title lang="en">Signals</sub-title>
     <category lang="en">All Kids Outta The Pool</category>
     <episode-num system="onscreen">2</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/VxDpdPC.gif"/>
+  </programme>
+  <programme start="20261224104211 +0000" stop="20261224111015 +0000" channel="toonami-west">
+    <title lang="en">Paranoia Agent</title>
+    <sub-title lang="en">A Man's Path</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/j0QCkzc.gif"/>
+  </programme>
+  <programme start="20261224111015 +0000" stop="20261224113735 +0000" channel="toonami-west">
+    <title lang="en">Sgt. Frog</title>
+    <sub-title lang="en">Blood Violence Death Kill!</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/6qmdAtv.gif"/>
+  </programme>
+  <programme start="20261224113735 +0000" stop="20261224120000 +0000" channel="toonami-west">
+    <title lang="en">The Slayers</title>
+    <sub-title lang="en">SHOCK! Sairaag Falls!</sub-title>
+    <category lang="en">All Kids Outta The Pool</category>
+    <episode-num system="onscreen">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/izHAHny.gif"/>
   </programme>
   <programme start="20261224120000 +0000" stop="20261224122909 +0000" channel="toonami-west">
     <title lang="en">Pokemon</title>
@@ -1413,26 +1328,12 @@
     <episode-num system="onscreen">36</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
-  <programme start="20261224134921 +0000" stop="20261224141239 +0000" channel="toonami-west">
+  <programme start="20261224134921 +0000" stop="20261224150029 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z</title>
     <sub-title lang="en">He's Always Late</sub-title>
     <category lang="en">Toonami</category>
     <episode-num system="onscreen">274</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261224141239 +0000" stop="20261224143559 +0000" channel="toonami-west">
-    <title lang="en">Dragon Ball Z</title>
-    <sub-title lang="en">Granddaughter Pan</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">275</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
-  </programme>
-  <programme start="20261224143559 +0000" stop="20261224150029 +0000" channel="toonami-west">
-    <title lang="en">Mobile Fighter G Gundam</title>
-    <sub-title lang="en">Assault of the Four Evil Kings! Soaring Raven Gundam</sub-title>
-    <category lang="en">Toonami</category>
-    <episode-num system="onscreen">42</episode-num>
-    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
   </programme>
   <programme start="20261224150029 +0000" stop="20261224151031 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z: Abridged</title>
@@ -1448,98 +1349,95 @@
     <episode-num system="onscreen">27</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261224152304 +0000" stop="20261224155304 +0000" channel="toonami-west">
+  <programme start="20261224152304 +0000" stop="20261224153321 +0000" channel="toonami-west">
     <title lang="en">Dragon Ball Z: Abridged</title>
     <sub-title lang="en">Freeza Burn</sub-title>
     <category lang="en">Special: DBZ Abridged</category>
     <episode-num system="onscreen">28</episode-num>
     <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261222130633 +0000" stop="20261222140000 +0000" channel="snick-east">
-    <title lang="en">Flipper The New Adventures</title>
-    <category lang="en">Nickelodeon 1</category>
-    <episode-num system="onscreen">56</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTUzNTA4NTA4OF5BMl5BanBnXkFtZTcwNDQ1Mjg4NA@@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
+  <programme start="20261224153321 +0000" stop="20261224154321 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball Z: Abridged</title>
+    <sub-title lang="en">Freeza: The Final Cut Part 1</sub-title>
+    <category lang="en">Special: DBZ Abridged</category>
+    <episode-num system="onscreen">29</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261222140000 +0000" stop="20261222142604 +0000" channel="snick-east">
-    <title lang="en">Maya the Bee</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">22</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTU5MDY0OTE3MV5BMl5BanBnXkFtZTcwNjYwODgxMQ@@._V1_UY1200_CR76,0,630,1200_AL_.jpg"/>
+  <programme start="20261224154321 +0000" stop="20261224155330 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball Z: Abridged</title>
+    <sub-title lang="en">Freeza: The Final Cut Part 2</sub-title>
+    <category lang="en">Special: DBZ Abridged</category>
+    <episode-num system="onscreen">30</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
   </programme>
-  <programme start="20261222142604 +0000" stop="20261222145606 +0000" channel="snick-east">
-    <title lang="en">David The Gnome</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">22</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMDljMDQ1MTgtZjZmZC00ZDc5LWE5ZTQtOWVlNWI1NTNkMDBlXkEyXkFqcGdeQXVyNjExODE1MDc@._V1_UY1200_CR101,0,630,1200_AL_.jpg"/>
+  <programme start="20261224155330 +0000" stop="20261224161116 +0000" channel="toonami-west">
+    <title lang="en">Ed Edd Eddy Fa-la-la la-la Ed</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261222145606 +0000" stop="20261222152945 +0000" channel="snick-east">
-    <title lang="en">Busy World of Richard Scarry</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">28</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTY4NTg4NzkzMF5BMl5BanBnXkFtZTgwNjE4MzIxMjE@._V1_UY1200_CR239,0,630,1200_AL_.jpg"/>
+  <programme start="20261224161116 +0000" stop="20261224162532 +0000" channel="toonami-west">
+    <title lang="en">George and Juniors Christmas Spectacular</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261222152945 +0000" stop="20261222160000 +0000" channel="snick-east">
-    <title lang="en">Muppet Babies</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">10</episode-num>
+  <programme start="20261224162532 +0000" stop="20261224163916 +0000" channel="toonami-west">
+    <title lang="en">Johnny Bravo Twas the Night</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261222160000 +0000" stop="20261222162840 +0000" channel="snick-east">
-    <title lang="en">Allegras Window</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">10</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjA5NDM2MzQ1NV5BMl5BanBnXkFtZTcwODM3NTMyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
+  <programme start="20261224163916 +0000" stop="20261224165327 +0000" channel="toonami-west">
+    <title lang="en">I Am Weasel Happy Baboon Holidays</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261222162840 +0000" stop="20261222165713 +0000" channel="snick-east">
-    <title lang="en">Gullah Gullah Island</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">56</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjE1Mjc4MDQ1NF5BMl5BanBnXkFtZTcwMTc2MTIyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
+  <programme start="20261224165327 +0000" stop="20261224194823 +0000" channel="toonami-west">
+    <title lang="en">I Am Weasel I Rs first Bike</title>
+    <category lang="en">Cartoon Cartoon Christmas</category>
   </programme>
-  <programme start="20261222165713 +0000" stop="20261222172817 +0000" channel="snick-east">
-    <title lang="en">Little Bear</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">25</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTczNDQwMjU3MF5BMl5BanBnXkFtZTcwODUwMzMzMQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
+  <programme start="20261224194823 +0000" stop="20261224200100 +0000" channel="toonami-west">
+    <title lang="en">Harvey Birdman, Attorney at Law</title>
+    <sub-title lang="en">The Devlin Made Me Do It</sub-title>
+    <category lang="en">Ghost Planet</category>
+    <episode-num system="onscreen">11</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Ong5s2M.gif"/>
   </programme>
-  <programme start="20261222172817 +0000" stop="20261222180000 +0000" channel="snick-east">
-    <title lang="en">Blue's Clues</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">19</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjE1OTE3MzE0OV5BMl5BanBnXkFtZTcwOTk4OTQ1MQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
+  <programme start="20261224200100 +0000" stop="20261224214126 +0000" channel="toonami-west">
+    <title lang="en">Polar Express</title>
+    <category lang="en">Christmas Eve Block 1</category>
   </programme>
-  <programme start="20261222180000 +0000" stop="20261222183038 +0000" channel="snick-east">
-    <title lang="en">Flipper</title>
-    <category lang="en">Nickelodeon 2</category>
-    <episode-num system="onscreen">24</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BZmUzZGFiYTYtY2I3Ny00MGJmLTlmZTItNTNhZTJjZGQyNDdiXkEyXkFqcGdeQXVyNzc5MjA3OA@@._V1_UY1200_CR83,0,630,1200_AL_.jpg"/>
+  <programme start="20261224214126 +0000" stop="20261224220349 +0000" channel="toonami-west">
+    <title lang="en">Batman Christmas with the Joker</title>
+    <category lang="en">Christmas Eve Block 1</category>
   </programme>
-  <programme start="20261222183038 +0000" stop="20261222190000 +0000" channel="snick-east">
-    <title lang="en">Lassie</title>
-    <category lang="en">Nickelodeon 2</category>
-    <episode-num system="onscreen">59</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMmU1ZmY2OGQtYTcyMy00NGNhLWI4NWEtMzcwYzkxNjVmNGI0XkEyXkFqcGdeQXVyNTM5NzI0NDY@._V1_UY1200_CR87,0,630,1200_AL_.jpg"/>
+  <programme start="20261224220349 +0000" stop="20261224222636 +0000" channel="toonami-west">
+    <title lang="en">Pokemon Holiday Hi-Jinx</title>
+    <category lang="en">Christmas Block 2</category>
   </programme>
-  <programme start="20261222190000 +0000" stop="20261222190856 +0000" channel="snick-east">
-    <title lang="en">The Gumby Show</title>
-    <category lang="en">Nickelodeon 3</category>
-    <episode-num system="onscreen">16</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTc3MTg3ODIzM15BMl5BanBnXkFtZTcwMzgyODkyMQ@@._V1_UY1200_CR97,0,630,1200_AL_.jpg"/>
+  <programme start="20261224222636 +0000" stop="20261224224650 +0000" channel="toonami-west">
+    <title lang="en">Batman Holiday Knights</title>
+    <category lang="en">Christmas Block 2</category>
   </programme>
-  <programme start="20261222190856 +0000" stop="20261222193858 +0000" channel="snick-east">
-    <title lang="en">Alvin and the Chipmunks</title>
-    <category lang="en">Nickelodeon 3</category>
-    <episode-num system="onscreen">8</episode-num>
+  <programme start="20261224224650 +0000" stop="20261224231533 +0000" channel="toonami-west">
+    <title lang="en">Batman Invasion Of The Secret Santas</title>
+    <category lang="en">Christmas Eve Block 3</category>
   </programme>
-  <programme start="20261222193858 +0000" stop="20261222200453 +0000" channel="snick-east">
-    <title lang="en">Inspector Gadget</title>
-    <category lang="en">Nickelodeon 3</category>
-    <episode-num system="onscreen">12</episode-num>
+  <programme start="20261224231533 +0000" stop="20261224234628 +0000" channel="toonami-west">
+    <title lang="en">Justice League Comfort and Joy</title>
+    <category lang="en">Christmas Eve Block 3</category>
   </programme>
-  <programme start="20261222200453 +0000" stop="20261222203337 +0000" channel="snick-east">
-    <title lang="en">The Adventures of Tintin</title>
-    <category lang="en">Nickelodeon 3</category>
-    <episode-num system="onscreen">25</episode-num>
+  <programme start="20261224234628 +0000" stop="20261225004750 +0000" channel="toonami-west">
+    <title lang="en">Sailor Moon S Movie</title>
+    <category lang="en">Christmas Eve Block 3</category>
+  </programme>
+  <programme start="20261225004750 +0000" stop="20261225011144 +0000" channel="toonami-west">
+    <title lang="en">Dragon Ball</title>
+    <sub-title lang="en">King Piccolo's Wish</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">112</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261225011144 +0000" stop="20261225014144 +0000" channel="toonami-west">
+    <title lang="en">Sailor Moon</title>
+    <sub-title lang="en">Fractious Friends</sub-title>
+    <category lang="en">Toonami</category>
+    <episode-num system="onscreen">38</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
   </programme>
   <programme start="20261222203337 +0000" stop="20261222210000 +0000" channel="snick-east">
     <title lang="en">BeetleJuice</title>
@@ -2042,94 +1940,97 @@
     <episode-num system="onscreen">58</episode-num>
     <icon src="https://m.media-amazon.com/images/M/MV5BMjE1Mjc4MDQ1NF5BMl5BanBnXkFtZTcwMTc2MTIyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261224165915 +0000" stop="20261224172915 +0000" channel="snick-east">
+  <programme start="20261224165915 +0000" stop="20261224173114 +0000" channel="snick-east">
     <title lang="en">Little Bear</title>
     <category lang="en">Nick Jr 2</category>
     <episode-num system="onscreen">27</episode-num>
     <icon src="https://m.media-amazon.com/images/M/MV5BMTczNDQwMjU3MF5BMl5BanBnXkFtZTcwODUwMzMzMQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222130000 +0000" stop="20261222132940 +0000" channel="snick-west">
-    <title lang="en">The Lucy Show</title>
-    <category lang="en">Nick at Nite 4</category>
-    <episode-num system="onscreen">139</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BYmYzYzhmYjMtMTI3Mi00MjU4LTkwMDctODNiYjU1ZGQ1ZmZjXkEyXkFqcGdeQXVyNzkyMDY4NTA@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
+  <programme start="20261224173114 +0000" stop="20261224180000 +0000" channel="snick-east">
+    <title lang="en">Blue's Clues</title>
+    <category lang="en">Nick Jr 2</category>
+    <episode-num system="onscreen">21</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjE1OTE3MzE0OV5BMl5BanBnXkFtZTcwOTk4OTQ1MQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222132940 +0000" stop="20261222140000 +0000" channel="snick-west">
-    <title lang="en">Green Acres</title>
-    <category lang="en">Nick at Nite 4</category>
-    <episode-num system="onscreen">35</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTczMTQ1ODg3N15BMl5BanBnXkFtZTcwMTQ2NTQ4NA@@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
+  <programme start="20261224180000 +0000" stop="20261224183115 +0000" channel="snick-east">
+    <title lang="en">Flipper</title>
+    <category lang="en">Nickelodeon 2</category>
+    <episode-num system="onscreen">26</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmUzZGFiYTYtY2I3Ny00MGJmLTlmZTItNTNhZTJjZGQyNDdiXkEyXkFqcGdeQXVyNzc5MjA3OA@@._V1_UY1200_CR83,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222140000 +0000" stop="20261222142940 +0000" channel="snick-west">
-    <title lang="en">The Patty Duke Show</title>
-    <category lang="en">Nick at Nite 5</category>
+  <programme start="20261224183115 +0000" stop="20261224190000 +0000" channel="snick-east">
+    <title lang="en">Lassie</title>
+    <category lang="en">Nickelodeon 2</category>
+    <episode-num system="onscreen">60</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMmU1ZmY2OGQtYTcyMy00NGNhLWI4NWEtMzcwYzkxNjVmNGI0XkEyXkFqcGdeQXVyNTM5NzI0NDY@._V1_UY1200_CR87,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224190852 +0000" channel="snick-east">
+    <title lang="en">The Gumby Show</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">18</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTc3MTg3ODIzM15BMl5BanBnXkFtZTcwMzgyODkyMQ@@._V1_UY1200_CR97,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224190852 +0000" stop="20261224193747 +0000" channel="snick-east">
+    <title lang="en">Alvin and the Chipmunks</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">9</episode-num>
+  </programme>
+  <programme start="20261224193747 +0000" stop="20261224200619 +0000" channel="snick-east">
+    <title lang="en">Inspector Gadget</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">14</episode-num>
+  </programme>
+  <programme start="20261224200619 +0000" stop="20261224203409 +0000" channel="snick-east">
+    <title lang="en">The Adventures of Tintin</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">27</episode-num>
+  </programme>
+  <programme start="20261224203409 +0000" stop="20261224210000 +0000" channel="snick-east">
+    <title lang="en">BeetleJuice</title>
+    <category lang="en">Nickelodeon 3</category>
     <episode-num system="onscreen">87</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTg1MDQ3MzQ3NF5BMl5BanBnXkFtZTcwNjc5NTQ4NA@@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222142940 +0000" stop="20261222150000 +0000" channel="snick-west">
-    <title lang="en">The Many Loves of Dobie Gillis</title>
-    <category lang="en">Nick at Nite 5</category>
-    <episode-num system="onscreen">55</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTExNTg5MDM3OTdeQTJeQWpwZ15BbWU2MDA4ODkzNg@@._V1_UY1200_CR103,0,630,1200_AL_.jpg"/>
+  <programme start="20261224210000 +0000" stop="20261224212923 +0000" channel="snick-east">
+    <title lang="en">Nickelodeon Arcade</title>
+    <category lang="en">Nickelodeon 4</category>
+    <episode-num system="onscreen">40</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTcwNDIyMDIwOV5BMl5BanBnXkFtZTgwOTEzNjgwMzE@._V1_UY1200_CR485,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222150000 +0000" stop="20261222153327 +0000" channel="snick-west">
-    <title lang="en">Fifteen</title>
-    <category lang="en">Nickelodeon 1</category>
-    <episode-num system="onscreen">6</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BNDU1YmU5MjMtNmRjMi00MWU3LTg3OTYtZTE4ODY1YTQ2ZGIwXkEyXkFqcGdeQXVyNDA5ODU0NDg@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
+  <programme start="20261224212923 +0000" stop="20261224220000 +0000" channel="snick-east">
+    <title lang="en">Global Guts</title>
+    <category lang="en">Nickelodeon 4</category>
+    <episode-num system="onscreen">4</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOTBjYTYxNDYtOTg3MC00ZDI2LThiMjItZmE4MGRhNWJhNmEyL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNjM2NDIwMzQ@._V1_UY1200_CR877,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222153327 +0000" stop="20261222160633 +0000" channel="snick-west">
-    <title lang="en">Mr Wizard</title>
-    <category lang="en">Nickelodeon 1</category>
-    <episode-num system="onscreen">30</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BM2UyZjgzMzQtMjUyMi00NDkxLWEyMDAtOTEwZjY2MmYwZTljXkEyXkFqcGdeQXVyNTAyNDQ2NjI@._V1_UY1200_CR140,0,630,1200_AL_.jpg"/>
+  <programme start="20261224220000 +0000" stop="20261224222935 +0000" channel="snick-east">
+    <title lang="en">Hey Arnold!</title>
+    <category lang="en">Nickelodeon 5</category>
+    <episode-num system="onscreen">69</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZTEwNTNiYjYtMTk4Mi00NWJhLWJhYmQtMmM5YzI0M2ZjMmZhXkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_UY1200_CR93,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222160633 +0000" stop="20261222170000 +0000" channel="snick-west">
-    <title lang="en">Flipper The New Adventures</title>
-    <category lang="en">Nickelodeon 1</category>
-    <episode-num system="onscreen">56</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTUzNTA4NTA4OF5BMl5BanBnXkFtZTcwNDQ1Mjg4NA@@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
+  <programme start="20261224222935 +0000" stop="20261224230000 +0000" channel="snick-east">
+    <title lang="en">Rockos Modern Life</title>
+    <category lang="en">Nickelodeon 5</category>
+    <episode-num system="onscreen">18</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjc5YmYwZmEtZjA3Ni00MWUxLWFjMmYtMzE3NTNiY2MyZTlmXkEyXkFqcGdeQXVyNjk1Njg5NTA@._V1_UY1200_CR84,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222170000 +0000" stop="20261222172604 +0000" channel="snick-west">
-    <title lang="en">Maya the Bee</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">22</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTU5MDY0OTE3MV5BMl5BanBnXkFtZTcwNjYwODgxMQ@@._V1_UY1200_CR76,0,630,1200_AL_.jpg"/>
+  <programme start="20261224230000 +0000" stop="20261224232952 +0000" channel="snick-east">
+    <title lang="en">Salute Your Shorts</title>
+    <category lang="en">Nickelodeon 6</category>
+    <episode-num system="onscreen">17</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTg2NDIwNDY5N15BMl5BanBnXkFtZTcwODE5MTI1MQ@@._V1_UY1200_CR112,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222172604 +0000" stop="20261222175606 +0000" channel="snick-west">
-    <title lang="en">David The Gnome</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">22</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMDljMDQ1MTgtZjZmZC00ZDc5LWE5ZTQtOWVlNWI1NTNkMDBlXkEyXkFqcGdeQXVyNjExODE1MDc@._V1_UY1200_CR101,0,630,1200_AL_.jpg"/>
+  <programme start="20261224232952 +0000" stop="20261225000053 +0000" channel="snick-east">
+    <title lang="en">Hey Dude!</title>
+    <category lang="en">Nickelodeon 6</category>
+    <episode-num system="onscreen">42</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BOTgwZDQ3MmItNDc0NC00YjAxLThlYWQtNTQ3OWJjYzlmMjNlXkEyXkFqcGdeQXVyNjk1Njg5NTA@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261222175606 +0000" stop="20261222182945 +0000" channel="snick-west">
-    <title lang="en">Busy World of Richard Scarry</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">28</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTY4NTg4NzkzMF5BMl5BanBnXkFtZTgwNjE4MzIxMjE@._V1_UY1200_CR239,0,630,1200_AL_.jpg"/>
-  </programme>
-  <programme start="20261222182945 +0000" stop="20261222190000 +0000" channel="snick-west">
-    <title lang="en">Muppet Babies</title>
-    <category lang="en">Nick Jr 1</category>
-    <episode-num system="onscreen">10</episode-num>
-  </programme>
-  <programme start="20261222190000 +0000" stop="20261222192840 +0000" channel="snick-west">
-    <title lang="en">Allegras Window</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">10</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjA5NDM2MzQ1NV5BMl5BanBnXkFtZTcwODM3NTMyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
-  </programme>
-  <programme start="20261222192840 +0000" stop="20261222195713 +0000" channel="snick-west">
-    <title lang="en">Gullah Gullah Island</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">56</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMjE1Mjc4MDQ1NF5BMl5BanBnXkFtZTcwMTc2MTIyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
-  </programme>
-  <programme start="20261222195713 +0000" stop="20261222202817 +0000" channel="snick-west">
-    <title lang="en">Little Bear</title>
-    <category lang="en">Nick Jr 2</category>
-    <episode-num system="onscreen">25</episode-num>
-    <icon src="https://m.media-amazon.com/images/M/MV5BMTczNDQwMjU3MF5BMl5BanBnXkFtZTcwODUwMzMzMQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
+  <programme start="20261225000053 +0000" stop="20261225003053 +0000" channel="snick-east">
+    <title lang="en">Doug</title>
+    <category lang="en">Nickelodeon 6</category>
+    <episode-num system="onscreen">14</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTQ2NTQzNzI0MV5BMl5BanBnXkFtZTcwNTA5NzMwMg@@._V1_UY1200_CR113,0,630,1200_AL_.jpg"/>
   </programme>
   <programme start="20261222202817 +0000" stop="20261222210000 +0000" channel="snick-west">
     <title lang="en">Blue's Clues</title>
@@ -2636,10 +2537,95 @@
     <episode-num system="onscreen">58</episode-num>
     <icon src="https://m.media-amazon.com/images/M/MV5BMTUzNTA4NTA4OF5BMl5BanBnXkFtZTcwNDQ1Mjg4NA@@._V1_UY1200_CR85,0,630,1200_AL_.jpg"/>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="snick-west">
+  <programme start="20261224170000 +0000" stop="20261224172826 +0000" channel="snick-west">
     <title lang="en">The Littl Bits</title>
     <category lang="en">Nick Jr 1</category>
     <episode-num system="onscreen">12</episode-num>
     <icon src="https://m.media-amazon.com/images/M/MV5BZThlOGYyMTQtZjBmOS00NTU2LWJlZDktMGFhZmU0ODZiZWUzXkEyXkFqcGdeQXVyNjExODE1MDc@._V1_UY1200_CR119,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224172826 +0000" stop="20261224180139 +0000" channel="snick-west">
+    <title lang="en">Mysterious Cities of Gold</title>
+    <category lang="en">Nick Jr 1</category>
+    <episode-num system="onscreen">22</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTkxOTk0NjU1M15BMl5BanBnXkFtZTcwMzk4OTk1MQ@@._V1_UY1200_CR112,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224180139 +0000" stop="20261224183152 +0000" channel="snick-west">
+    <title lang="en">Busy World of Richard Scarry</title>
+    <category lang="en">Nick Jr 1</category>
+    <episode-num system="onscreen">30</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTY4NTg4NzkzMF5BMl5BanBnXkFtZTgwNjE4MzIxMjE@._V1_UY1200_CR239,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224183152 +0000" stop="20261224190000 +0000" channel="snick-west">
+    <title lang="en">Muppet Babies</title>
+    <category lang="en">Nick Jr 1</category>
+    <episode-num system="onscreen">12</episode-num>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224192934 +0000" channel="snick-west">
+    <title lang="en">Allegras Window</title>
+    <category lang="en">Nick Jr 2</category>
+    <episode-num system="onscreen">12</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjA5NDM2MzQ1NV5BMl5BanBnXkFtZTcwODM3NTMyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224192934 +0000" stop="20261224195915 +0000" channel="snick-west">
+    <title lang="en">Gullah Gullah Island</title>
+    <category lang="en">Nick Jr 2</category>
+    <episode-num system="onscreen">58</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjE1Mjc4MDQ1NF5BMl5BanBnXkFtZTcwMTc2MTIyMQ@@._V1_UY1200_CR7,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224195915 +0000" stop="20261224203114 +0000" channel="snick-west">
+    <title lang="en">Little Bear</title>
+    <category lang="en">Nick Jr 2</category>
+    <episode-num system="onscreen">27</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTczNDQwMjU3MF5BMl5BanBnXkFtZTcwODUwMzMzMQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224203114 +0000" stop="20261224210000 +0000" channel="snick-west">
+    <title lang="en">Blue's Clues</title>
+    <category lang="en">Nick Jr 2</category>
+    <episode-num system="onscreen">21</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMjE1OTE3MzE0OV5BMl5BanBnXkFtZTcwOTk4OTQ1MQ@@._V1_UY1200_CR110,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261224213115 +0000" channel="snick-west">
+    <title lang="en">Flipper</title>
+    <category lang="en">Nickelodeon 2</category>
+    <episode-num system="onscreen">26</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BZmUzZGFiYTYtY2I3Ny00MGJmLTlmZTItNTNhZTJjZGQyNDdiXkEyXkFqcGdeQXVyNzc5MjA3OA@@._V1_UY1200_CR83,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224213115 +0000" stop="20261224220000 +0000" channel="snick-west">
+    <title lang="en">Lassie</title>
+    <category lang="en">Nickelodeon 2</category>
+    <episode-num system="onscreen">60</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMmU1ZmY2OGQtYTcyMy00NGNhLWI4NWEtMzcwYzkxNjVmNGI0XkEyXkFqcGdeQXVyNTM5NzI0NDY@._V1_UY1200_CR87,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224220000 +0000" stop="20261224220852 +0000" channel="snick-west">
+    <title lang="en">The Gumby Show</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">18</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTc3MTg3ODIzM15BMl5BanBnXkFtZTcwMzgyODkyMQ@@._V1_UY1200_CR97,0,630,1200_AL_.jpg"/>
+  </programme>
+  <programme start="20261224220852 +0000" stop="20261224223747 +0000" channel="snick-west">
+    <title lang="en">Alvin and the Chipmunks</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">9</episode-num>
+  </programme>
+  <programme start="20261224223747 +0000" stop="20261224230619 +0000" channel="snick-west">
+    <title lang="en">Inspector Gadget</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">14</episode-num>
+  </programme>
+  <programme start="20261224230619 +0000" stop="20261224233409 +0000" channel="snick-west">
+    <title lang="en">The Adventures of Tintin</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">27</episode-num>
+  </programme>
+  <programme start="20261224233409 +0000" stop="20261225000000 +0000" channel="snick-west">
+    <title lang="en">BeetleJuice</title>
+    <category lang="en">Nickelodeon 3</category>
+    <episode-num system="onscreen">87</episode-num>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="snick-west">
+    <title lang="en">Nickelodeon Arcade</title>
+    <category lang="en">Nickelodeon 4</category>
+    <episode-num system="onscreen">40</episode-num>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTcwNDIyMDIwOV5BMl5BanBnXkFtZTgwOTEzNjgwMzE@._V1_UY1200_CR485,0,630,1200_AL_.jpg"/>
   </programme>
 </tv>
